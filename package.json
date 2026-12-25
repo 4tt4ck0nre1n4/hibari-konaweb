@@ -84,7 +84,7 @@
     "astro": "^7.3.8",
     "astro-icon": "^1.1.2",
     "astro-pagefind": "^2.0.1",
-    "axios": "^1.7.2",
+    "axios": "^1.22.0",
     "dotenv": "^16.4.5",
     "fs-extra": "^11.2.0",
     "gsap": "^3.12.5",
